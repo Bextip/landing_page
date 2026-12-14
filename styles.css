@@ -325,7 +325,7 @@ p { margin: 0 0 1em; }
 .tiers { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 .tier {
   position: relative; display: flex; flex-direction: column;
-  padding: 40px 24px 24px; border-radius: 20px; background: var(--white);   /* 40px u góry: miejsce na etykietę „Polecany” – nazwy pakietów w jednej linii */
+  padding: 28px 24px 24px; border-radius: 20px; background: var(--white);   /* bez etykiety „Polecany” (Łukasz, 14.12.2026) – wcześniej 40px u góry na nią */
   border: 1px solid rgba(28, 79, 149, .08); box-shadow: var(--shadow-md);
 }
 .tier__name { font-size: 1.25rem; margin: 0; }
@@ -339,7 +339,7 @@ p { margin: 0 0 1em; }
 .tier__from { font: 500 .9rem/1 var(--font); letter-spacing: 0; color: var(--text); }
 .tier--hero .tier__from { color: var(--on-blue); }
 /* węższe kafelki (do 1240px): mniejsza cena, żeby „od” i „za gracza / miesiąc” mieściły się obok niej w każdym kafelku */
-@media (max-width: 1240px) and (min-width: 1101px) { .tier { padding: 40px 18px 20px; } .tier__price b { font-size: 1.7rem; } }
+@media (max-width: 1240px) and (min-width: 1101px) { .tier { padding: 28px 18px 20px; } .tier__price b { font-size: 1.7rem; } }
 /* 1241–1366px (m.in. laptop 1920×1080 ze skalowaniem 150% = 1280px): mniejsza cena i węższe boki kafelka, żeby
    „od 6,45 zł za gracza / miesiąc” stało w jednej linii (20.11.2026, po dodaniu „od”). Przy 1101–1240px (np. iPad
    poziomo) „za gracza / miesiąc” schodzi pod cenę – większe zmniejszenie osłabiłoby cenę */
@@ -359,8 +359,8 @@ p { margin: 0 0 1em; }
 .tier__buy .tier__price { margin-top: 0; }
 .tier__cta { margin: 0; padding-top: 20px; }
 .tier__cta .btn { width: 100%; }
-/* wyróżniony pakiet (recommended: true w config.js – Mid) – niebieski z karty znaku, etykieta „Polecany” na górnej
-   krawędzi (wymiary przycisku z kafelka – .tag.tier__badge przy .tag.card__badge) */
+/* wyróżniony pakiet (recommended: true w config.js – Mid) – niebieski z karty znaku; bez etykiety „Polecany” (Łukasz,
+   14.12.2026: usunięta; styl .tag.tier__badge został, gdyby wróciła) */
 .tier--hero { background: var(--blue); }
 .tier--hero .tier__name, .tier--hero .tier__price b, .tier--hero .tier__limits b, .tier--hero .tier__pp b { color: var(--white); }
 .tier--hero .tier__price, .tier--hero .tier__limits, .tier--hero .tier__pp { color: var(--on-blue); }
@@ -515,7 +515,7 @@ details p { color: var(--text); margin: 12px 0 0; }
 
 /* Responsive */
 @media (max-width: 1100px) {
-  .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 680px; margin-inline: auto; row-gap: 44px; }   /* row-gap: miejsce na „Polecany” nad kafelkiem w drugim rzędzie */
+  .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 680px; margin-inline: auto; row-gap: 20px; }
   .tier--wide { max-width: 680px; margin-inline: auto; grid-template-columns: minmax(0, 1fr) auto; }
   .tier--wide .tier__cta { grid-column: 1 / -1; }
   .tier--wide .tier__cta .btn { width: 100%; }
@@ -572,9 +572,7 @@ details p { color: var(--text); margin: 12px 0 0; }
   .br-other .window__ctrls { width: 72px; background-size: 72px 24px; }
 }
 @media (max-width: 560px) {
-  /* jedna kolumna: zwykłe odstępy między kafelkami, dodatkowe miejsce tylko nad kafelkiem z etykietą „Polecany” */
   .tiers { grid-template-columns: minmax(0, 1fr); row-gap: 20px; }
-  .tier--hero { margin-top: 24px; }
   .tier--wide { grid-template-columns: minmax(0, 1fr); }
   .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
   .footer__bottom { flex-direction: column-reverse; align-items: center; text-align: center; }

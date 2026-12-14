@@ -1,6 +1,6 @@
 (function () {
   var CFG = window.BEXTIP_CONFIG, I18N = window.BEXTIP_I18N;
-  var ASSET_V = "20261120o";   // wersja w adresach ikon – podbij razem z ?v= w index.html, gdy zmieni się plik ikony
+  var ASSET_V = "20261214a";   // wersja w adresach ikon – podbij razem z ?v= w index.html, gdy zmieni się plik ikony
   var lang = "pl";
   var billing = CFG.billingPeriods[0];   // okres płatności w cenniku: pierwszy z config.js (od 20.11.2026 tylko "month")
   var includedOpen = false;   // „W każdym pakiecie”: pełna lista funkcji rozwinięta (przycisk pod grupami)
@@ -58,7 +58,6 @@
     $("planGrid").innerHTML =
       '<ul class="tiers">' + tiers.map(function (p) {
         return '<li class="tier' + (p.recommended ? " tier--hero" : "") + '">' +
-          (p.recommended ? '<span class="tag tier__badge">' + esc(t.recommended) + "</span>" : "") +
           '<h3 class="tier__name">' + esc(t.names[p.id]) + "</h3>" +
           '<ul class="tier__limits">' + points([
             t.upTo.replace("{n}", p.players),

@@ -248,7 +248,8 @@ swoją formę (`#inside`, ekran Tips&Stats) → Jak to działa (`#how`, 4 kroki)
   karty: komputer 340px (rozwinięta 625px), telefon 374px (rozwinięta ok. 1370px; wcześniej cała lista ok. 1260px).
 - Ceny w kafelkach: Sora 600, jak tytuły kart (wcześniej 800 – po odchudzeniu nagłówków wyglądały za ciężko). Hasło
   i tytuły sekcji mają od 20.11.2026 grubość 400, ceny zostały 600 – to najważniejsza informacja w kafelku.
-- „Polecany”: `recommended: true` – **Mid** (Łukasz, 11.11.2026): niebieski kafelek z etykietą na górnej krawędzi
+- Wyróżniony pakiet: `recommended: true` – **Mid** (Łukasz, 11.11.2026): niebieski kafelek. **Etykieta „Polecany” usunięta**
+  (Łukasz, 14.12.2026; kafelki mają teraz 28px u góry zamiast 40px, odstępy między rzędami 20px). Wcześniej etykieta na górnej krawędzi
   w wymiarach przycisku z kafelka (45px, .95rem / 600 – ta sama reguła co „Stworzony dla firm”). Kafelki mają 40px
   górnego odstępu, żeby nazwy pakietów stały w jednej linii; przy 2 × 2 odstęp między rzędami 44px, na telefonie
   24px więcej tylko nad wyróżnionym kafelkiem.
@@ -455,7 +456,7 @@ Stronę otwieraj przez serwer, nie przez dwuklik w `index.html`.
 
 ## Wersje plików (cache)
 
-`index.html` ładuje `styles.css`, `config.js`, `i18n.js` i `script.js` z wersją w adresie (`?v=20261120o`).
+`index.html` ładuje `styles.css`, `config.js`, `i18n.js` i `script.js` z wersją w adresie (`?v=20261214a`).
 Po zmianie któregoś z tych plików podbij wersję (np. `20261111a`) we wszystkich linkach – GitHub Pages
 trzyma pliki w pamięci przeglądarki do 10 minut. Tę samą wersję mają logo w menu i stopce oraz favicon,
 a ikony kart „Dla kogo” – `ASSET_V` w `script.js`: po podmianie pliku z tą samą nazwą (10.11.2026 nowe kolory logo
