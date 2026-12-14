@@ -163,6 +163,15 @@ swoją formę (`#inside`, ekran Tips&Stats) → Jak to działa (`#how`, 4 kroki)
   nie zostawało samo w linii.
 - `#inside` (Łukasz, 20.11.2026): w opisie zdanie o czacie (rozmowy o wynikach, punktacji i tabeli) i piąty punkt
   „Czat dla wszystkich graczy”. W `#about` zamiast „a w Lidze Mistrzów nawet na miesiące” – „a nawet na miesiące”.
+- **Bextip to nie hazard** (Łukasz, 14.12.2026): w FAQ drugie pytanie „Czy Bextip to hazard albo zakłady
+  bukmacherskie?” (EN: „Is Bextip gambling or sports betting?”) – najpierw fakty (gracze niczego nie wpłacają i nie
+  wygrywają pieniędzy, abonament to opłata firmy za narzędzie), potem wniosek: nie jest grą hazardową ani zakładem
+  wzajemnym w rozumieniu ustawy o grach hazardowych; na końcu zdanie o nagrodach – firma może je ufundować, ale gracze
+  nie płacą za udział i nie składają się na pulę (taka składka zrobiłaby z typera zakład wzajemny). Wersja EN bez
+  odwołania do polskiej ustawy. W stopce pod opisem drugi akapit (`footer.noGambling`, wcześniej pusty `footer.invite`):
+  „Gra toczy się wyłącznie o punkty, bez wpłat i wygranych pieniężnych, dlatego Bextip nie jest grą hazardową ani
+  zakładem bukmacherskim.” Słowa z listy karty („obstawiać”, „stawka”, „kupon”) pominięte; „zakład” tylko
+  w zaprzeczeniu, jako termin z ustawy. FAQ ma teraz 10 pytań (kolumny 5 + 5).
 - **Kafelek Bextip w porównaniu** (`#about`, Łukasz, 11.11.2026): niebieski, zamiast napisu „Bextip” biały logotyp
   28px wysokości – większy od tytułów kafelków obok (Łukasz, 11.11.2026: przy 17px ginął wśród punktów; karta znaku: logo co najmniej 24px), etykieta „Stworzony dla firm”
   na górnej krawędzi i przycisk „Wybierz pakiet” na dolnej – do połowy poza kafelkiem, jak na eqrento.com; kafelek ma
@@ -456,7 +465,7 @@ Stronę otwieraj przez serwer, nie przez dwuklik w `index.html`.
 
 ## Wersje plików (cache)
 
-`index.html` ładuje `styles.css`, `config.js`, `i18n.js` i `script.js` z wersją w adresie (`?v=20261214a`).
+`index.html` ładuje `styles.css`, `config.js`, `i18n.js` i `script.js` z wersją w adresie (`?v=20261214b`).
 Po zmianie któregoś z tych plików podbij wersję (np. `20261111a`) we wszystkich linkach – GitHub Pages
 trzyma pliki w pamięci przeglądarki do 10 minut. Tę samą wersję mają logo w menu i stopce oraz favicon,
 a ikony kart „Dla kogo” – `ASSET_V` w `script.js`: po podmianie pliku z tą samą nazwą (10.11.2026 nowe kolory logo
@@ -473,6 +482,10 @@ podpinaniu domeny Claude najpierw przypomina Łukaszowi o danych firmy do stopki
 - Linki Stripe w `config.js` – 8 Payment Links: 4 pakiety × PLN / EUR, tylko miesięcznie (cennik od 20.11.2026;
   płatność roczna zawieszona).
 - Regulamin i Polityka prywatności – linki w stopce prowadzą na razie do `#`.
+- **Regulamin: zapis „to nie hazard”** (Łukasz, 14.12.2026): czym jest usługa (gra wyłącznie o punkty, bez wpłat graczy
+  i wygranych pieniężnych) i zakaz używania Bextip do gier o pieniądze, np. zrzutek graczy do puli nagród – spójnie
+  z FAQ „Czy Bextip to hazard…” i zdaniem w stopce. Zdanie o ustawie o grach hazardowych (FAQ, stopka) warto przed
+  uruchomieniem pokazać prawnikowi.
 - ~~Konto GitHub i repozytorium~~ – zrobione 10.11.2026. DNS i własna domena bextip.site – patrz „Publikacja”.
 - Lżejsze ekrany: `typowania.svg` i `tips-stats.svg` mają po 400–600 KB.
 - **Karta znaku 1.7** – po wszystkich poprawkach strony (Łukasz, 20.11.2026; do tego czasu karta najwyżej 1.6):

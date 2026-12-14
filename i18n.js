@@ -148,6 +148,9 @@ window.BEXTIP_I18N = {
       title: "Najczęstsze pytania",
       items: [
         { q: "Jakie rozgrywki można typować?", a: "Bextip obsługuje różne rozgrywki sportowe, np. Ligę Mistrzów UEFA, angielską Premier League, polską Ekstraligę czy amerykański NHL, a także wielkie turnieje, takie jak Mistrzostwa Świata. Dostępne rozgrywki zobaczysz przy tworzeniu gry." },
+        // hazard (Łukasz, 14.12.2026): najpierw fakty (brak wpłat i wygranych pieniężnych), potem wniosek o ustawie; zdanie
+        // o nagrodach – składka graczy do puli zrobiłaby z typera zakład wzajemny. To samo krótko w stopce (footer.noGambling)
+        { q: "Czy Bextip to hazard albo zakłady bukmacherskie?", a: "Nie. Gracze niczego nie wpłacają i nie wygrywają pieniędzy – typują wyniki wyłącznie o punkty, a o miejscu w tabeli decyduje trafność typów. Abonament opłaca firma – to opłata za narzędzie, a nie wpłata do gry. Dlatego Bextip nie jest grą hazardową ani zakładem wzajemnym (bukmacherskim) w rozumieniu ustawy o grach hazardowych. Firma może ufundować zwycięzcom nagrody – ważne tylko, żeby gracze nie płacili za udział i nie składali się na pulę nagród." },
         { q: "Czy pracownicy muszą coś instalować?", a: "Nie. Bextip działa w każdej przeglądarce internetowej – na komputerze i smartfonie. Nie wymaga instalacji aplikacji ani integracji przez dział IT." },
         { q: "Jak szybko możemy zacząć?", a: "Dosłownie w kilka minut: wybierasz pakiet, tworzysz grę i przekazujesz pracownikom kod zaproszenia. Jeśli chcesz, pomożemy Ci przy każdym kroku." },
         { q: "Jak gracze dołączają do gry?", a: "Administrator gry otrzymuje 6-cyfrowy kod zaproszenia. Pracownik rejestruje się na bextip.com, potwierdza adres e-mail kodem weryfikacyjnym i wpisuje kod gry – to wszystko." },
@@ -160,7 +163,8 @@ window.BEXTIP_I18N = {
     },
     footer: {
       about: "Bextip to automatyczny typer on-line stworzony w celu angażowania użytkowników i integrowania społeczności poprzez ekscytujące, wciągające doświadczenie przewidywania rezultatów wydarzeń sportowych.",
-      invite: "",
+      // drugi akapit pod opisem: Bextip to nie hazard (Łukasz, 14.12.2026; pełniej w FAQ „Czy Bextip to hazard…”)
+      noGambling: "Gra toczy się wyłącznie o punkty, bez wpłat i wygranych pieniężnych, dlatego Bextip nie jest grą hazardową ani zakładem bukmacherskim.",
       contactTitle: "Kontakt", siteTitle: "Serwis", appTitle: "Aplikacja",
       login: "Zaloguj się", register: "Załóż konto",
       tagline1: "Stworzone z pasją w", tagline2: "Polsce,", tagline3: "dla zespołów, które typują na", tagline4: "świecie",
@@ -305,6 +309,8 @@ window.BEXTIP_I18N = {
       title: "Frequently asked questions",
       items: [
         { q: "Which competitions can we play?", a: "Bextip covers a range of sports competitions, e.g. the UEFA Champions League, the English Premier League, Poland’s Ekstraliga or the American NHL, as well as major tournaments such as the World Cup. You’ll see the available competitions when you create a game." },
+        // bez odwołania do polskiej ustawy – klienci z innych krajów podlegają własnym przepisom (Łukasz, 14.12.2026)
+        { q: "Is Bextip gambling or sports betting?", a: "No. Players don’t pay anything and can’t win money – they predict results for points only, and their place in the ranking depends on how accurate their picks are. The subscription is paid by the company for the tool, not as a payment into the game. So Bextip is not gambling or a betting service. Your company can give prizes to the winners – just make sure players don’t pay to take part or chip in to a prize pool." },
         { q: "Do employees have to install anything?", a: "No. Bextip works in any web browser – on desktop and smartphone. No app to install and no integration by your IT department." },
         { q: "How quickly can we start?", a: "In literally a few minutes: choose a package, create your game and share the invitation code with your employees. If you like, we’ll help you with every step." },
         { q: "How do players join the game?", a: "The game administrator gets a 6-digit invitation code. An employee registers at bextip.com, confirms their e-mail with a verification code and enters the game code – that’s all." },
@@ -317,7 +323,7 @@ window.BEXTIP_I18N = {
     },
     footer: {
       about: "Bextip is an automated online prediction game designed to engage and bring people together through the exciting and immersive experience of forecasting the outcomes of sporting events.",
-      invite: "",
+      noGambling: "The game is played for points only, with no payments and no cash winnings, so Bextip is not gambling or a betting service.",
       contactTitle: "Contact", siteTitle: "Site", appTitle: "App",
       login: "Log in", register: "Create an account",
       tagline1: "Made with passion in", tagline2: "Poland,", tagline3: "for teams that predict around the", tagline4: "world",
